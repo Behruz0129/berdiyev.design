@@ -373,8 +373,8 @@ export async function downloadResumePdf(t: Translate, locale: Locale) {
     title: t("about.modmeTitle"),
     meta: t("about.modmePeriod"),
     paragraphs: [t("about.modmeSummary")],
-    // 5 landing dizayni va frontendi · 4 CRM va ta'lim jarayonlarini bilish
-    bullets: [5, 4].map((i) => t(`about.modmeBullet${i}`)),
+    // 1 product ishlari (2025-yil iyuldan) · 5 landing dizayni va frontendi
+    bullets: [1, 5].map((i) => t(`about.modmeBullet${i}`)),
   });
 
   // ── Ta'lim ───────────────────────────────────────────────────────────────
@@ -388,6 +388,7 @@ export async function downloadResumePdf(t: Translate, locale: Locale) {
   // ── Ko'nikmalar ──────────────────────────────────────────────────────────
   sectionLabel(t("about.skillsTitle"));
   skillsCard([
+    t("about.skillsProduct"),
     t("about.skillsDesign"),
     t("about.skillsCode"),
       /*

@@ -13,7 +13,7 @@ export const siteConfig = {
   url: "https://berdiyev.design",
   name: "Berdiyev Behruzbek",
   shortName: "berdiyev.design",
-  role: "UI/UX Designer & Front End Developer",
+  role: "Product Manager & Product Designer",
   locale: "en",
 
   /** `tel:` havolasi uchun — bo'shliqsiz. */

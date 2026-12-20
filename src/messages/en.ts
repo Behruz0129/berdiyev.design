@@ -11,19 +11,19 @@ export const en = {
     greeting: "Hi, I'm",
     shortName: "Behruz!",
     rolePrefix: "I'm",
-    role1: "a UI/UX Designer",
-    role2: "a Front End Developer",
+    role1: "a Product Manager",
+    role2: "a Product Designer",
     lead:
-      "I take a product from the first sketch to the running site — design, frontend and deployment, one person answerable for the result.",
+      "I take products from understanding users to a shipped release — priorities, design and code, one person answerable for the result.",
     stat1Value: "600+",
     stat1Label: "interactive screens and apps shipped",
     stat2Value: "90+",
     stat2Label: "Lighthouse across every metric",
     stat3Value: "15×",
     stat3Label: "lighter media — 137 MB down to 9 MB",
-    title: "UI/UX Designer & Front End Developer",
+    title: "Product Manager & Product Designer",
     description:
-      "From an idea to a running product: design, frontend, backend and deployment. I build landing pages, web apps and interactive systems for education and service businesses.",
+      "From a user problem to a shipped product: product management, UX/UI design and code. I lead product work for an EdTech SaaS used by 400+ education centers and build landing pages, web apps and interactive systems.",
     viewProjects: "See my work",
     contactMe: "Get in touch",
     techStack: "Tools I work with",
@@ -74,11 +74,11 @@ export const en = {
     resumeGenerating: "Preparing PDF...",
     resumeError: "Could not generate the PDF. Please try again.",
     bio1:
-      "My name is Berdiyev Behruzbek and I live and work in Tashkent. I do UI/UX design and front end — taking a product from the first sketch in Figma to a site running on a server. Most of my work has been for education and service businesses.",
+      "My name is Berdiyev Behruzbek and I live and work in Tashkent. I work where product management, UX/UI design and code meet — understanding what users need, setting priorities, designing in Figma and shipping. Most of my work has been for education and service businesses.",
     bio2:
-      "Supporting more than 400 educational centres at Modme CRM showed me first-hand where users actually get stuck, and I bring that into every design.",
+      "Supporting more than 400 educational centres at Modme CRM showed me first-hand where users actually get stuck. Since July 2025 I also lead product work there — turning that feedback into priorities, clear tasks for developers and releases.",
     modmeSummary:
-      "Supported 400+ educational centers, bridged clients and developers, and moved between product, sales and UI/UX roles.",
+      "Head of the technical department and, since July 2025, product manager for a CRM/LMS used by 400+ education centers — feedback, priorities, developer tasks, testing and releases.",
     iccSummary:
       "Designed the UI system and managed production for 600+ interactive exhibition screens and apps across three historical themes.",
     education: "Education",
@@ -87,26 +87,27 @@ export const en = {
     school2: "2022–2027",
     school2Desc: "Tashkent State Technical University — Bachelor student",
     school2Note: "External (part-time) format.",
-    modmeTitle: "Modme CRM — IT Support Manager",
-    modmePeriod: "2024 – Present",
-    modmeBullet1: "Work with more than 400 educational centers.",
-    modmeBullet2: "Communicate with administrators, managers and staff.",
-    modmeBullet3: "Act as a bridge between developers and clients.",
+    modmeTitle: "Modme CRM — Head of Technical Department / Product Manager",
+    modmePeriod: "Feb 2024 – Present",
+    modmeBullet1:
+      "Since July 2025, I lead product work: collecting customer feedback, prioritizing, writing tasks for developers, testing and releasing — new features ship in 1–3 days.",
+    modmeBullet2: "Supported 400+ education centers; daily communication with administrators, managers and staff.",
+    modmeBullet3: "Act as a bridge between customers and developers.",
     modmeBullet4:
       "Deep understanding of CRM systems and how educational centers actually run day to day.",
     modmeBullet5:
       "Alongside support, I designed and built the Modme.uz landing page — see the case study.",
     iccTitle:
       "Islamic Civilization Center Interactive Systems — UI/UX Designer & Project Manager",
-    iccPeriod: "2025",
-    iccDuration: "8 months",
+    iccPeriod: "Jul – Dec 2025",
+    iccDuration: "6 months",
     iccDesc:
       "Took part in building the interactive digital systems for the Center of Islamic Civilization in Tashkent — software for exhibition screens and touch displays.",
     iccTheme1: "Pre-Islamic period",
     iccTheme2: "First Renaissance",
     iccTheme3: "Second Renaissance",
     iccApps:
-      "More than 600 interactive screens and apps were produced (.apk, .exe and BrightSign builds). The project ran for 8 months.",
+      "More than 600 interactive screens and apps were produced (.apk, .exe and BrightSign builds).",
     iccBullet1: "Reading and interpreting government technical specifications.",
     iccBullet2: "Designing the UI/UX in Figma.",
     iccBullet3: "Explaining the designs to the developer.",
@@ -117,13 +118,15 @@ export const en = {
       "Worked together with international installation specialists and the Planet9 team responsible for museum technologies.",
     iccBullet8: "All systems were prepared for the official opening of the center.",
     skillsTitle: "Skills",
+    skillsProduct:
+      "Product — customer feedback and discovery, prioritization and backlog, tasks and specs for developers, testing and releases, MVP.",
     skillsDesign:
       "Design — Figma, design systems and UI kits, prototyping, mobile and desktop layouts, developer handoff.",
     skillsCode:
       "Frontend — HTML, CSS/SCSS, TailwindCSS, JavaScript, TypeScript, React, Next.js, Framer Motion.",
     /** CV only: a short, design-first profile that replaces the bio. */
     resumeProfile:
-      "UI/UX designer and front end developer. I take a product from the first sketch in Figma to a site running on a server. Most recent major piece — 600+ interactive screens for the Islamic Civilization Center; before that, working with 400+ educational centres showed me first-hand where users actually get stuck.",
+      "Product manager and product designer. I take products from understanding users to a shipped release: priorities, design in Figma and code. At Modme CRM I lead product work for an EdTech SaaS used by 400+ education centers; I also designed the UI system for 600+ interactive screens at the Islamic Civilization Center.",
     /** Short form for the CV — the full list stays on the About page. */
     skillsBackendShort:
       "Backend basics — REST API, auth and roles, deployment (Vercel, self-hosted).",
@@ -251,7 +254,7 @@ export const en = {
       shortDescription:
         "Landing page for the Modme CRM & LMS platform, used by educational centers.",
       context:
-        "I work at Modme CRM as IT Support Manager; the landing page was a project outside my main role — I did the design and the frontend myself.",
+        "I work at Modme CRM as Head of Technical Department and Product Manager; the landing page was a project outside my main role — I did the design and the frontend myself.",
       overviewRole: "UI/UX Design + Frontend Development",
       overviewDuration: "3–4 weeks",
       overviewTool0: "Figma",
@@ -465,7 +468,7 @@ export const en = {
   },
   footer: {
     name: "Berdiyev Behruzbek",
-    role: "UI/UX Designer & Front End Developer",
+    role: "Product Manager & Product Designer",
     rights: "All rights reserved",
   },
   notFound: {
