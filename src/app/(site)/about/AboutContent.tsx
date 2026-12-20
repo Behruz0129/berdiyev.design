@@ -129,6 +129,7 @@ export function AboutContent() {
         <Block title={t("about.skillsTitle")}>
           <BulletList
             items={[
+              t("about.skillsProduct"),
               t("about.skillsDesign"),
               t("about.skillsCode"),
               t("about.skillsBackend"),

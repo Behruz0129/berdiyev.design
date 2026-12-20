@@ -13,19 +13,19 @@ export const uz: Messages = {
     greeting: "Salom, men",
     shortName: "Behruz!",
     rolePrefix: "Men",
-    role1: "UI/UX Dizaynerman",
-    role2: "Front End dasturchiman",
+    role1: "Product Managerman",
+    role2: "Product Dizaynerman",
     lead:
-      "Mahsulotni birinchi eskizdan ishlab turgan saytgacha olib chiqaman — dizayn, frontend va serverga chiqarish, natija uchun bitta javobgar.",
+      "Mahsulotni foydalanuvchini tushunishdan tayyor relizgacha olib chiqaman — prioritet, dizayn va kod, natija uchun bitta javobgar.",
     stat1Value: "600+",
     stat1Label: "interaktiv ekran va ilova ishga tushdi",
     stat2Value: "90+",
     stat2Label: "Lighthouse — barcha ko'rsatkichlar bo'yicha",
     stat3Value: "15×",
     stat3Label: "yengilroq media — 137 MB dan 9 MB gacha",
-    title: "UI/UX Dizayner va Front End Dasturchi",
+    title: "Product Manager va Product Dizayner",
     description:
-      "G'oyadan ishlab turgan mahsulotgacha: dizayn, frontend, backend va serverga chiqarish. Ta'lim va xizmat ko'rsatish biznesi uchun landing sahifa, veb-ilova va interaktiv tizimlar quraman.",
+      "Foydalanuvchi muammosidan tayyor mahsulotgacha: mahsulot boshqaruvi, UX/UI dizayn va kod. 400+ ta'lim markazi ishlatadigan EdTech SaaS mahsulotida product ishlarini olib boraman, landing sahifa, veb-ilova va interaktiv tizimlar quraman.",
     viewProjects: "Ishlarimni ko'rish",
     contactMe: "Bog'lanish",
     techStack: "Ishlaydigan vositalarim",
@@ -76,11 +76,11 @@ export const uz: Messages = {
     resumeGenerating: "PDF tayyorlanmoqda...",
     resumeError: "PDF yaratib bo'lmadi. Qaytadan urinib ko'ring.",
     bio1:
-      "Ismim Berdiyev Behruzbek, Toshkentda yashayman va ishlayman. UI/UX dizayn hamda Front End — mahsulotni Figmadagi birinchi eskizdan serverda ishlab turgan holatiga qadar olib chiqaman. Tajribamda asosan ta'lim va xizmat ko'rsatish biznesi uchun ishlaganman.",
+      "Ismim Berdiyev Behruzbek, Toshkentda yashayman va ishlayman. Mahsulot boshqaruvi, UX/UI dizayn va kod kesishgan joyda ishlayman — foydalanuvchiga nima kerakligini tushunish, prioritet qo'yish, Figmada dizayn qilish va relizga chiqarish. Tajribamda asosan ta'lim va xizmat ko'rsatish biznesi uchun ishlaganman.",
     bio2:
-      "Modme CRMda 400 dan ortiq ta'lim markazini qo'llab-quvvatlaganim menga foydalanuvchi haqiqatda qayerda qiynalishini yaqindan ko'rsatdi va har bir dizaynga o'sha tajribani olib kiraman.",
+      "Modme CRMda 400 dan ortiq ta'lim markazini qo'llab-quvvatlaganim menga foydalanuvchi haqiqatda qayerda qiynalishini yaqindan ko'rsatdi. 2025-yil iyuldan u yerda product ishlarini ham olib boraman — o'sha fikrlarni prioritetga, dasturchi uchun aniq vazifaga va relizga aylantiraman.",
     modmeSummary:
-      "400 dan ortiq ta'lim markaziga xizmat ko'rsataman, mijoz va dasturchi o'rtasida ko'prik bo'laman, mahsulot, sotuv va UI/UX rollarida ham ishladim.",
+      "400+ ta'lim markazi ishlatadigan CRM/LMS da texnik bo'lim rahbari, 2025-yil iyuldan Product Manager ham — fikr yig'ish, prioritet, dasturchiga vazifa, test va reliz.",
     iccSummary:
       "Uch tarixiy mavzu bo'yicha 600 dan ortiq interaktiv ko'rgazma ekrani va ilovasi uchun UI tizimini loyihalab, ishlab chiqarishni boshqardim.",
     education: "Ta'lim",
@@ -89,26 +89,27 @@ export const uz: Messages = {
     school2: "2022–2027",
     school2Desc: "Toshkent davlat texnika universiteti — bakalavr",
     school2Note: "Sirtqi ta'lim shakli.",
-    modmeTitle: "Modme CRM — IT Support Manager",
-    modmePeriod: "2024 – Hozirgacha",
-    modmeBullet1: "400 dan ortiq ta'lim markazi bilan ishlash.",
-    modmeBullet2: "Administratorlar, menejerlar va xodimlar bilan muloqot.",
-    modmeBullet3: "Dasturchilar va mijozlar o'rtasida vositachi.",
+    modmeTitle: "Modme CRM — Texnik bo'lim rahbari / Product Manager",
+    modmePeriod: "2024-yil fevral – Hozirgacha",
+    modmeBullet1:
+      "2025-yil iyuldan product ishlarini olib boraman: mijozlar fikrini yig'ish, prioritetlash, dasturchiga vazifa yozish, testlash va reliz — yangi funksiyalar 1–3 kunda chiqadi.",
+    modmeBullet2: "400 dan ortiq ta'lim markaziga xizmat; administratorlar, menejerlar va xodimlar bilan kundalik muloqot.",
+    modmeBullet3: "Mijozlar va dasturchilar o'rtasida ko'prik.",
     modmeBullet4:
       "CRM tizimlari va ta'lim markazlarining kundalik jarayonlarini chuqur bilish.",
     modmeBullet5:
       "Qo'llab-quvvatlashdan tashqari Modme.uz landing sahifasini dizayn qilib, frontendini yozdim — batafsili loyihalar bo'limida.",
     iccTitle:
       "Islom sivilizatsiyasi markazi interaktiv tizimlari — UI/UX Dizayner va Loyiha menejeri",
-    iccPeriod: "2025",
-    iccDuration: "8 oy",
+    iccPeriod: "2025-yil iyul – dekabr",
+    iccDuration: "6 oy",
     iccDesc:
       "Toshkentdagi Islom sivilizatsiyasi markazi uchun interaktiv raqamli tizimlarni yaratishda ishtirok etdim — ko'rgazma ekranlari va sensorli displeylar uchun dasturiy ta'minot.",
     iccTheme1: "Islomgacha davr",
     iccTheme2: "Birinchi Uyg'onish",
     iccTheme3: "Ikkinchi Uyg'onish",
     iccApps:
-      "600 dan ortiq interaktiv ekran va ilova tayyorlandi (.apk, .exe va BrightSign buildlari). Loyiha 8 oy davom etdi.",
+      "600 dan ortiq interaktiv ekran va ilova tayyorlandi (.apk, .exe va BrightSign buildlari).",
     iccBullet1: "Davlat texnik talablarini o'qib, to'g'ri talqin qilish.",
     iccBullet2: "Figmada UI/UX dizayni.",
     iccBullet3: "Dizaynni dasturchiga tushuntirish.",
@@ -119,13 +120,15 @@ export const uz: Messages = {
       "Xalqaro o'rnatish mutaxassislari va muzey texnologiyalari uchun mas'ul Planet9 jamoasi bilan hamkorlik.",
     iccBullet8: "Barcha tizimlar markazning rasmiy ochilishiga tayyorlandi.",
     skillsTitle: "Ko'nikmalar",
+    skillsProduct:
+      "Mahsulot — mijozlar fikri va tadqiqot, prioritetlash va backlog, dasturchi uchun vazifa va texnik topshiriq, test va reliz, MVP.",
     skillsDesign:
       "Dizayn — Figma, dizayn tizimlari va UI kit, prototiplash, mobil va desktop maketlar, dasturchiga topshirish.",
     skillsCode:
       "Frontend — HTML, CSS/SCSS, TailwindCSS, JavaScript, TypeScript, React, Next.js, Framer Motion.",
     /** Faqat CV uchun: bio o'rniga turadigan qisqa, dizaynga qaratilgan profil. */
     resumeProfile:
-      "UI/UX dizayner va Front End dasturchi. Mahsulotni Figmadagi birinchi eskizdan ishlab turgan saytgacha olib chiqaman. Oxirgi yirik ish — Islom sivilizatsiyasi markazi uchun 600 dan ortiq interaktiv ekran; undan oldin 400 dan ortiq ta'lim markazi bilan ishlaganim foydalanuvchi qayerda qiynalishini yaqindan ko'rsatdi.",
+      "Product Manager va Product Dizayner. Mahsulotni foydalanuvchini tushunishdan tayyor relizgacha olib chiqaman: prioritet, Figmada dizayn va kod. Modme CRMda 400+ ta'lim markazi ishlatadigan EdTech SaaS mahsulotida product ishlarini olib boraman; Islom sivilizatsiyasi markazi uchun 600+ interaktiv ekranning UI tizimini loyihalaganman.",
     /** CV dagi qisqa variant — to'liq ro'yxat «Men haqimda» sahifasida qoladi. */
     skillsBackendShort:
       "Backend asoslari — REST API, autentifikatsiya va rollar, deploy (Vercel, o'z serveri).",
@@ -253,7 +256,7 @@ export const uz: Messages = {
       shortDescription:
         "Ta'lim markazlari ishlatadigan Modme CRM va LMS platformasi uchun landing sahifa.",
       context:
-        "Modme CRMda IT Support Manager sifatida ishlayman; landing sahifa asosiy vazifamdan tashqari loyiha bo'ldi — dizaynini ham, frontendini ham o'zim qildim.",
+        "Modme CRMda texnik bo'lim rahbari va Product Manager sifatida ishlayman; landing sahifa asosiy vazifamdan tashqari loyiha bo'ldi — dizaynini ham, frontendini ham o'zim qildim.",
       overviewRole: "UI/UX Dizayn + Frontend ishlab chiqish",
       overviewDuration: "3–4 hafta",
       overviewTool0: "Figma",
@@ -467,7 +470,7 @@ export const uz: Messages = {
   },
   footer: {
     name: "Berdiyev Behruzbek",
-    role: "UI/UX Dizayner va Front End Dasturchi",
+    role: "Product Manager va Product Dizayner",
     rights: "Barcha huquqlar himoyalangan",
   },
   notFound: {

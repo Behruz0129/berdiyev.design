@@ -66,7 +66,7 @@ export default function OpengraphImage() {
         </div>
 
         <div style={{ display: "flex", gap: 14 }}>
-          {["UI/UX Design", "Frontend", "Design Systems"].map((tag) => (
+          {["Product Management", "UX/UI Design", "Frontend"].map((tag) => (
             <div
               key={tag}
               style={{

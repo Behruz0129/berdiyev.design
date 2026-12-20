@@ -44,7 +44,7 @@ const geistMono = Geist_Mono({
 
 const title = `${siteConfig.name} — ${siteConfig.role}`;
 const description =
-  "Berdiyev Behruzbek — UI/UX designer and frontend developer in Tashkent. Landing pages, CRM interfaces and interactive systems. Case studies: GIGU Fashion Academy, the Modme CRM landing and 600+ interactive screens for the Islamic Civilization Center.";
+  "Berdiyev Behruzbek — product manager and product designer in Tashkent. EdTech SaaS product work, UX/UI design and code: landing pages, CRM interfaces and interactive systems. Case studies: GIGU Fashion Academy, the Modme CRM landing and 600+ interactive screens for the Islamic Civilization Center.";
 
 export const metadata: Metadata = {
   // metadataBase bo'lmasa OG rasm nisbiy path bilan qoladi va ijtimoiy
@@ -57,8 +57,9 @@ export const metadata: Metadata = {
   description,
   keywords: [
     "Berdiyev Behruzbek",
+    "product manager",
+    "product designer",
     "UI/UX designer",
-    "frontend developer",
     "Uzbekistan",
     "Next.js",
     "Figma",
