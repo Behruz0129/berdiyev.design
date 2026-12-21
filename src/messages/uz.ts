@@ -149,7 +149,7 @@ export const uz: Messages = {
   projects: {
     pageTitle: "Loyihalar",
     pageSubtitle:
-      "Tanlangan UI/UX va frontend ishlar — landing sahifalar, CRM landingi va interaktiv ko'rgazma tizimlari.",
+      "Tanlangan mahsulot va UI/UX ishlar — CRM moduli bilan mobil ilova, landing sahifalar va interaktiv ko'rgazma tizimlari.",
     countLabel: "ta loyiha",
     viewDetails: "Batafsil o'qish",
     detail: {
@@ -249,6 +249,53 @@ export const uz: Messages = {
       screenshot2Desc: "Kurs, filial va yosh to'g'ridan-to'g'ri formada tanlanadi.",
       screenshot3Title: "O'quvchilar natijalari",
       screenshot3Desc: "O'z brendini ochgan bitiruvchilar.",
+    },
+    "modme-app": {
+      title: "Modme App — Student & Teacher",
+      role: "Product Design + Product Management",
+      shortDescription:
+        "O'quv markazlari o'quvchi va o'qituvchilari uchun mobil ilova va uni boshqaradigan CRM moduli — user flow va wireframe'dan Light/Dark design system va WCAG bo'yicha tekshirilgan UI'gacha to'liq jarayon.",
+      context:
+        "Modme uchun mahsulot konsepti — u yerda texnik bo'lim va mahsulot ishlarini olib boraman. O'zim kodda yozgan prototipdan boshlab, uni Figma'da butun dizayn jarayonidan o'tkazdim.",
+      overviewRole: "Product Designer va Product Manager",
+      overviewDuration: "Konsept, 2026",
+      overviewTool0: "Figma",
+      overviewTool1: "Variables (Light/Dark)",
+      overviewTool2: "Auto layout",
+      overviewTool3: "Prototiplash",
+      overviewTool4: "Next.js prototip",
+      problem0:
+        "Modme CRM ma'murlar uchun qurilgan — o'quvchi va o'qituvchi tizim bilan bevosita ishlamaydi, shuning uchun uy vazifasi, test natijasi va davomat ularga kech yoki boshqa kanallar orqali yetib boradi.",
+      problem1:
+        "Uch xil foydalanuvchiga uch xil narsa kerak: o'quvchi keyin nima qilishini bilmoqchi, o'qituvchi davomat va baholashni bir necha bosishda qilmoqchi, admin esa ilovada nima ko'rinishini o'zi hal qilmoqchi.",
+      problem2:
+        "Ilova ochiq va qorong'i rejimda bir xil izchil bo'lishi va dizaynerning ekranidagina emas, hamma uchun o'qiladigan bo'lishi kerak edi.",
+      solution0:
+        "Uchta asosiy ssenariyni chizdim — uy vazifasini topshirish, onlayn test, davomat — va rangdan oldin qayta ishlatiladigan komponentlar bilan 12 ta lo-fi wireframe tayyorladim.",
+      solution1:
+        "Semantik o'zgaruvchilar (bg/, text/, tint/, status/) asosida Light va Dark rejimli design system qurdim: qorong'i rejim qayta chizilmaydi, frame rejimni almashtiradi. 12 qadamli tipografiya shkalasi text style'lar orqali qo'llangan.",
+      solution2:
+        "Bosh ekranni keyingi harakat atrofida qurdim: eng yaqin dars va eng shoshilinch vazifa tepada, asosiy tugma bitta. Coin va do'kon davomat va vazifani motivatsiyaga aylantiradi.",
+      solution3:
+        "CRM tomonini bitta ma'lumot manbai qilib loyihaladim: admin modulni o'chirsa, u o'quvchi va o'qituvchi ilovasidan darhol yo'qoladi.",
+      solution4:
+        "Har bir matn qatlami bo'yicha avtomatik WCAG kontrast auditi o'tkazdim: 142 ta xato juftlik topildi va tokenlar darajasida tuzatildi — yangi ekranlar ham shu tuzatishni oladi.",
+      results0:
+        "3 ta user flow, 12 ta wireframe, 16 ta mobil ekran (Light + Dark) va CRM modul sahifasi — muqovadan yakuniy UI'gacha ketma-ket o'qiladigan bitta Figma faylda.",
+      results1:
+        "Ikki rejimda 28 ta rang tokeni va 24 ta text style; ikkinchi darajali matn, status ranglari va chiplar WCAG AA dan o'tadi.",
+      results2:
+        "Xuddi shu ilovaning kodda yozilgan prototipi brauzerda ishlab turibdi.",
+      screenshot0Title: "Light UI",
+      screenshot0Desc: "O'quvchi va o'qituvchi ekranlari.",
+      screenshot1Title: "Dark mode",
+      screenshot1Desc: "Xuddi shu frame'lar, Dark rejimda.",
+      screenshot2Title: "User flow va wireframe",
+      screenshot2Desc: "3 ta flow, 12 ta lo-fi ekran.",
+      screenshot3Title: "Design system",
+      screenshot3Desc: "Tokenlar, tipografiya, kontrast juftliklari.",
+      screenshot4Title: "CRM moduli",
+      screenshot4Desc: "Admin ilovada nima ko'rinishini boshqaradi.",
     },
     "modme-landing": {
       title: "Modme.uz Landing sahifa",

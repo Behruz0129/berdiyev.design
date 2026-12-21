@@ -147,7 +147,7 @@ export const en = {
   projects: {
     pageTitle: "Projects",
     pageSubtitle:
-      "Selected UI/UX and frontend work — landing pages, a CRM landing and interactive exhibition systems.",
+      "Selected product and UI/UX work — a mobile app with its CRM module, landing pages and interactive exhibition systems.",
     countLabel: "case studies",
     viewDetails: "Read the case study",
     detail: {
@@ -247,6 +247,53 @@ export const en = {
       screenshot2Desc: "Course, branch and age are chosen right in the form.",
       screenshot3Title: "Student results",
       screenshot3Desc: "Graduates who launched their own brands.",
+    },
+    "modme-app": {
+      title: "Modme App — Student & Teacher",
+      role: "Product Design + Product Management",
+      shortDescription:
+        "A mobile app for students and teachers of learning centres, plus the CRM module that controls it — the full process from user flows and wireframes to a Light/Dark design system and WCAG-checked UI.",
+      context:
+        "A product concept for Modme, where I lead the technical department and product work. I started from my own coded prototype and took it through the whole design process in Figma.",
+      overviewRole: "Product Designer & Product Manager",
+      overviewDuration: "Concept, 2026",
+      overviewTool0: "Figma",
+      overviewTool1: "Variables (Light/Dark)",
+      overviewTool2: "Auto layout",
+      overviewTool3: "Prototyping",
+      overviewTool4: "Next.js prototype",
+      problem0:
+        "Modme CRM is built for administrators — students and teachers don't work with the system directly, so homework, test results and attendance reach them late or through other channels.",
+      problem1:
+        "Three different users need three different things: a student wants to know what to do next, a teacher wants attendance and grading in a few taps, an admin wants to decide what the app shows.",
+      problem2:
+        "The app had to stay consistent across light and dark mode and be readable for everyone, not only on a designer's screen.",
+      solution0:
+        "Mapped three core flows — submitting homework, taking an online test, taking attendance — and drew 12 lo-fi wireframes with reusable wireframe components before any colour.",
+      solution1:
+        "Built a design system on semantic variables (bg/, text/, tint/, status/) with Light and Dark modes: dark mode is not redrawn, the frame just switches mode. A 12-step type scale is applied through text styles.",
+      solution2:
+        "Designed the home screen around the next action: the nearest lesson and the most urgent homework sit on top with a single primary button. Coins and a shop turn attendance and homework into motivation.",
+      solution3:
+        "Designed the CRM side as one source of truth: when an admin switches a module off, it disappears from the student and teacher apps at once.",
+      solution4:
+        "Ran an automated WCAG contrast audit over every text layer: it found 142 failing pairs, fixed at token level so new screens inherit the fix.",
+      results0:
+        "3 user flows, 12 wireframes, 16 mobile screens (Light + Dark) and the CRM module page — in one Figma file that reads from cover to final UI.",
+      results1:
+        "28 colour tokens in two modes and 24 text styles; secondary text, status colours and chips pass WCAG AA.",
+      results2:
+        "A coded prototype of the same app runs in the browser.",
+      screenshot0Title: "Light UI",
+      screenshot0Desc: "Student and teacher screens.",
+      screenshot1Title: "Dark mode",
+      screenshot1Desc: "Same frames in the Dark variable mode.",
+      screenshot2Title: "User flows & wireframes",
+      screenshot2Desc: "3 flows, 12 lo-fi screens.",
+      screenshot3Title: "Design system",
+      screenshot3Desc: "Tokens, type scale, contrast pairs.",
+      screenshot4Title: "CRM module",
+      screenshot4Desc: "The admin controls what the apps show.",
     },
     "modme-landing": {
       title: "Modme.uz Landing Page",
