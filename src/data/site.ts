@@ -33,7 +33,7 @@ export const siteConfig = {
 
   socials: {
     telegram: "https://t.me/CBehruz",
-    linkedin: "https://www.linkedin.com/in/behruz-berdiyev-8a2800281/",
+    linkedin: "https://www.linkedin.com/in/behruz-berdiyev/",
     github: "https://github.com/Behruz0129",
     instagram: "https://instagram.com/berdiyev.design",
     /** ⚠ Havola hali yo'q. Bo'sh bo'lsa ikonka umuman chiqmaydi. */
