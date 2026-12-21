@@ -65,6 +65,47 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "modme-app",
+    title: "Modme App — Student & Teacher",
+    year: "2026",
+    role: "Product Design + Product Management",
+    shortDescription:
+      "A mobile app for students and teachers of learning centres, plus the CRM module that controls it — the full process from user flows and wireframes to a Light/Dark design system and WCAG-checked UI.",
+    context:
+      "A product concept for Modme, where I lead the technical department and product work. I started from my own coded prototype and took it through the whole design process in Figma.",
+    heroImage: "/projects/modme-app.jpg",
+    overview: {
+      role: "Product Designer & Product Manager",
+      duration: "Concept, 2026",
+      tools: ["Figma", "Variables (Light/Dark)", "Auto layout", "Prototyping", "Next.js prototype"],
+    },
+    problem: [
+      "Modme CRM is built for administrators — students and teachers don't work with the system directly, so homework, test results and attendance reach them late or through other channels.",
+      "Three different users need three different things: a student wants to know what to do next, a teacher wants attendance and grading in a few taps, an admin wants to decide what the app shows.",
+      "The app had to stay consistent across light and dark mode and be readable for everyone, not only on a designer's screen.",
+    ],
+    solution: [
+      "Mapped three core flows — submitting homework, taking an online test, taking attendance — and drew 12 lo-fi wireframes with reusable wireframe components before any colour.",
+      "Built a design system on semantic variables (bg/, text/, tint/, status/) with Light and Dark modes: dark mode is not redrawn, the frame just switches mode. A 12-step type scale is applied through text styles.",
+      "Designed the home screen around the next action: the nearest lesson and the most urgent homework sit on top with a single primary button. Coins and a shop turn attendance and homework into motivation.",
+      "Designed the CRM side as one source of truth: when an admin switches a module off, it disappears from the student and teacher apps at once.",
+      "Ran an automated WCAG contrast audit over every text layer: it found 142 failing pairs, fixed at token level so new screens inherit the fix.",
+    ],
+    results: [
+      "3 user flows, 12 wireframes, 16 mobile screens (Light + Dark) and the CRM module page — in one Figma file that reads from cover to final UI.",
+      "28 colour tokens in two modes and 24 text styles; secondary text, status colours and chips pass WCAG AA.",
+      "A coded prototype of the same app runs in the browser.",
+    ],
+    screenshots: [
+      { title: "Light UI", image: "/projects/modme-app-light.jpg", description: "Student and teacher screens." },
+      { title: "Dark mode", image: "/projects/modme-app-dark.jpg", description: "Same frames, Dark variable mode." },
+      { title: "User flows & wireframes", image: "/projects/modme-app-wireframes.jpg", description: "3 flows, 12 lo-fi screens." },
+      { title: "Design system", image: "/projects/modme-app-design-system.jpg", description: "Tokens, type scale, contrast pairs." },
+      { title: "CRM module", image: "/projects/modme-app-crm.jpg", description: "Admin controls what the apps show." },
+    ],
+    demoUrl: "https://modme-prototype-gamma.vercel.app",
+  },
+  {
     slug: "ramz-film",
     title: "RAMZ FILM",
     year: "2026",
@@ -247,7 +288,7 @@ export const projects: Project[] = [
     shortDescription:
       "Landing page for Modme CRM & LMS: premium design, micro-animations, platform info (pricing, benefits, docs, gamification), resources, and Telegram-integrated demo form.",
     context:
-      "Modme CRMda IT Support Manager sifatida ishlayman; landing sahifa asosiy vazifamdan tashqari loyiha bo'lib, dizayni va frontendini to'liq o'zim bajardim.",
+      "I work at Modme CRM as Head of Technical Department and Product Manager; the landing page was a project outside my main role — I did the design and the frontend myself.",
     heroImage: "/projects/modme.png",
     overview: {
       role: "UI/UX Design + Frontend Development",
