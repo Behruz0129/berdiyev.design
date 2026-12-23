@@ -3,6 +3,7 @@ export const en = {
     home: "Home",
     about: "About",
     projects: "Projects",
+    graphic: "Graphic design",
     resources: "Resources",
     contact: "Contact",
   },
@@ -143,6 +144,56 @@ export const en = {
     interest1: "Drawing and sketching by hand — most designs start on paper.",
     interest2: "Hiking — a couple of mountain hikes above 2800 m.",
     interest3: "Strategy and co-op games.",
+  },
+  graphic: {
+    pageTitle: "Graphic design",
+    pageSubtitle:
+      "Social media, event posters, branding and print, content series and motion — work for an EdTech product, universities and brands.",
+    countLabel: "works",
+    downloadPdf: "Download PDF portfolio",
+    aiNote: "Illustrations made with AI (Gemini); composition, type and system by me",
+    ctaTitle: "Need a designer for your marketing team?",
+    ctaText:
+      "Posts, Reels covers, posters, print and presentations — fast and on brand. The full portfolio is in one PDF.",
+    homeTitle: "Graphic design",
+    homeDesc: "Reels covers, posters, branding and print, YouTube thumbnails and motion — a separate gallery.",
+    sections: {
+      reels: {
+        title: "Reels covers",
+        client: "Modme",
+        desc: "A series of covers for Modme's Instagram Reels: one grid, one headline style, an orange glow and 3D glass icons. Every new video drops into the same system, so the feed reads as one brand.",
+      },
+      carousel: {
+        title: "Instagram carousel",
+        client: "Modme",
+        desc: "A 6-slide carousel that explains the product: each slide is one idea, a big headline and a real interface piece. Built so a viewer gets the point without reading the caption.",
+      },
+      posters: {
+        title: "Posters and ads",
+        client: "Modme · PORLA · PDP · YOKI",
+        desc: "Event posters with speaker cards and dates, product ads and social posts for an education marathon, a university and a clothing brand.",
+      },
+      print: {
+        title: "Branding and print",
+        client: "Modme",
+        desc: "Business cards and staff badges in the Modme brand, prepared for print, plus a typographic poster.",
+      },
+      series: {
+        title: "Content series",
+        client: "Instagram · 18 parts",
+        desc: "«If you lived in 1950…» — an 18-part story series. One template, a large serif headline and a consistent character style keep the whole series recognisable.",
+      },
+      thumbnails: {
+        title: "YouTube thumbnails",
+        client: "YouTube",
+        desc: "Thumbnails built to be read in a second: a face, an emotion, 2–3 words and a contrasting accent.",
+      },
+      motion: {
+        title: "Motion",
+        client: "Modme",
+        desc: "A product walkthrough and a TV presentation: interface screens and key messages in motion.",
+      },
+    },
   },
   projects: {
     pageTitle: "Projects",

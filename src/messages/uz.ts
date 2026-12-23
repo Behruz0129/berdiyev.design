@@ -5,6 +5,7 @@ export const uz: Messages = {
     home: "Bosh sahifa",
     about: "Men haqimda",
     projects: "Loyihalar",
+    graphic: "Grafik dizayn",
     resources: "Resurslar",
     contact: "Aloqa",
   },
@@ -145,6 +146,56 @@ export const uz: Messages = {
     interest1: "Qo'lda chizish va eskiz — ko'p dizayn qog'ozdan boshlanadi.",
     interest2: "Hiking — 2800 m dan baland cho'qqilarga bir necha marta chiqqanman.",
     interest3: "Strategik va co-op o'yinlar.",
+  },
+  graphic: {
+    pageTitle: "Grafik dizayn",
+    pageSubtitle:
+      "SMM, tadbir afishalari, brending va bosma, kontent seriyalari va motion — EdTech mahsuloti, universitet va brendlar uchun qilingan ishlar.",
+    countLabel: "ta ish",
+    downloadPdf: "PDF portfolioni yuklab olish",
+    aiNote: "Illyustratsiyalar AI (Gemini) yordamida; kompozitsiya, tipografiya va tizim — o'zim",
+    ctaTitle: "Marketing jamoangizga dizayner kerakmi?",
+    ctaText:
+      "Postlar, Reels muqovalari, afishalar, bosma va taqdimotlar — tez va brend uslubida. To'liq portfolio bitta PDF faylda.",
+    homeTitle: "Grafik dizayn",
+    homeDesc: "Reels muqovalari, afishalar, brending va bosma, YouTube thumbnail va motion — alohida galereya.",
+    sections: {
+      reels: {
+        title: "Reels muqovalari",
+        client: "Modme",
+        desc: "Modme Instagram Reels uchun muqovalar turkumi: bitta setka, bitta sarlavha uslubi, to'q sariq yorug'lik va 3D shisha ikonkalar. Har yangi video shu tizimga tushadi, shuning uchun lenta bitta brend bo'lib o'qiladi.",
+      },
+      carousel: {
+        title: "Instagram karusel",
+        client: "Modme",
+        desc: "Mahsulotni tushuntiradigan 6 slaydli karusel: har slaydda bitta fikr, katta sarlavha va haqiqiy interfeys bo'lagi. Izohni o'qimasdan ham mazmun tushunarli bo'lishi uchun qurilgan.",
+      },
+      posters: {
+        title: "Afisha va reklama",
+        client: "Modme · PORLA · PDP · YOKI",
+        desc: "Spikerlar kartochkasi va sanalari bilan tadbir afishalari, mahsulot reklamasi hamda ta'lim marafoni, universitet va kiyim brendi uchun postlar.",
+      },
+      print: {
+        title: "Brending va bosma",
+        client: "Modme",
+        desc: "Modme brendidagi vizit karta va xodimlar bejiklari — bosmaga tayyorlangan, hamda tipografik afisha.",
+      },
+      series: {
+        title: "Kontent seriyasi",
+        client: "Instagram · 18 qism",
+        desc: "«Agar sen 1950-yilda…» — 18 qismli hikoya seriyasi. Bitta shablon, katta serif sarlavha va bir xil personaj uslubi butun seriyani tanib olinadigan qiladi.",
+      },
+      thumbnails: {
+        title: "YouTube thumbnail",
+        client: "YouTube",
+        desc: "Bir soniyada o'qiladigan thumbnail'lar: yuz, emotsiya, 2–3 so'z va kontrast aksent.",
+      },
+      motion: {
+        title: "Motion",
+        client: "Modme",
+        desc: "Mahsulot bo'ylab qisqa video va TV taqdimot: interfeys ekranlari va asosiy xabarlar harakatda.",
+      },
+    },
   },
   projects: {
     pageTitle: "Loyihalar",

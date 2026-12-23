@@ -202,6 +202,40 @@ export function HomeContent() {
               );
             })}
           </div>
+          {/*
+            Grafik dizayn — alohida galereya. Mahsulot loyihalaridan ajratilgan:
+            product vakansiyasidagi odam afishalarni ko'rmaydi, grafik dizayner
+            izlayotgan odam esa bir bosishda ishlarga tushadi.
+          */}
+          <Link
+            href="/graphic"
+            className="card group mt-3 grid overflow-hidden focus-visible:focus-ring md:grid-cols-[1fr_1.4fr]"
+          >
+            <div className="flex flex-col justify-center gap-3 p-6 sm:p-8">
+              <span className="card-label self-start">{t("nav.graphic")}</span>
+              <h3 className="text-[clamp(1.3rem,2.4vw,1.7rem)] font-semibold leading-[1.15] tracking-[-0.03em] text-foreground">
+                {t("graphic.homeTitle")}
+              </h3>
+              <p className="text-[14px] leading-6 text-muted">{t("graphic.homeDesc")}</p>
+              <span className="mt-1 inline-flex items-center gap-1.5 text-sm font-medium text-accent">
+                {t("home.viewAll")}
+                <ArrowUpRight size={15} weight="bold" className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </span>
+            </div>
+            <div className="grid grid-cols-4 gap-2 p-3 md:p-4">
+              {["reels-3", "carousel-1", "porla-light", "series-01"].map((f) => (
+                <div key={f} className="relative aspect-[9/16] overflow-hidden rounded-xl border border-line">
+                  <Image
+                    src={`/graphic/${f}.jpg`}
+                    alt=""
+                    fill
+                    sizes="(max-width: 768px) 25vw, 160px"
+                    className="object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+                  />
+                </div>
+              ))}
+            </div>
+          </Link>
         </Reveal>
 
         {/* ── Xizmatlar ─────────────────────────────────── */}
