@@ -106,6 +106,7 @@ export function GraphicContent() {
                     section.columns === 2 && "columns-1 sm:columns-2",
                     section.columns === 3 && "columns-2 lg:columns-3",
                     section.columns === 4 && "columns-2 md:columns-3 lg:columns-4",
+                    section.columns === 6 && "columns-2 sm:columns-3 lg:columns-6",
                   )}
                 >
                   {section.items.map((item) => (
@@ -171,7 +172,7 @@ function Tile({
   onOpen,
 }: {
   item: GraphicItem;
-  columns: 2 | 3 | 4;
+  columns: 2 | 3 | 4 | 6;
   onOpen: () => void;
 }) {
   const sizes =
@@ -179,7 +180,9 @@ function Tile({
       ? "(max-width: 640px) 100vw, 560px"
       : columns === 3
         ? "(max-width: 1024px) 50vw, 370px"
-        : "(max-width: 768px) 50vw, (max-width: 1024px) 33vw, 280px";
+        : columns === 4
+          ? "(max-width: 768px) 50vw, (max-width: 1024px) 33vw, 280px"
+          : "(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 190px";
   return (
     <button
       type="button"

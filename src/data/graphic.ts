@@ -26,7 +26,7 @@ export type GraphicVideo = {
 export type GraphicSection = {
   id: "reels" | "carousel" | "posters" | "print" | "series" | "thumbnails" | "motion";
   /** Ustunlar soni katta ekranda. */
-  columns: 2 | 3 | 4;
+  columns: 2 | 3 | 4 | 6;
   ai?: boolean;
   items?: GraphicItem[];
   videos?: GraphicVideo[];
@@ -42,7 +42,7 @@ const g = (file: string, w: number, h: number, name: string): GraphicItem => ({
 export const graphicSections: GraphicSection[] = [
   {
     id: "reels",
-    columns: 3,
+    columns: 6,
     ai: true,
     items: [
       g("reels-2", 900, 1600, "Modme · Reels"),
