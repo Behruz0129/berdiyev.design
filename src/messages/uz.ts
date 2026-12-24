@@ -160,6 +160,11 @@ export const uz: Messages = {
     homeTitle: "Grafik dizayn",
     homeDesc: "Reels muqovalari, afishalar, brending va bosma, YouTube thumbnail va motion — alohida galereya.",
     sections: {
+      featured: {
+        title: "Tanlangan ishlar",
+        client: "Turli mijozlar",
+        desc: "Avval shularni ko'ring: turli mijoz va turli uslubdagi sakkizta ish. Pastda hammasi turlari bo'yicha.",
+      },
       reels: {
         title: "Reels muqovalari",
         client: "Modme",

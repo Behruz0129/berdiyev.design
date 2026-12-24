@@ -235,8 +235,12 @@ export function ScrambleText({
         qirqiladi va bir zumdan keyin joyiga tushadi. Qutining o'zida
         emas, aynan shu absolyut qatlamda: `overflow` inline-block ning
         tayanch chizig'ini o'zgartiradi va sarlavha qatori siljib ketardi.
+
+        Pastdan 0.25em zaxira: sarlavhaning qator balandligi zich (1.04),
+        shuning uchun «g», «p», «y» dumlari qatordan chiqib turadi. Qatlam
+        roppa-rosa quti bo'yicha kesilsa, «Manager» dagi «g» qirqilib qolardi.
       */}
-      <span className="absolute inset-0 overflow-hidden" aria-hidden>
+      <span className="absolute inset-x-0 top-0 -bottom-[0.25em] overflow-hidden" aria-hidden>
         {lead ? <span className="text-foreground">{lead}</span> : null}
         <span className={className}>{display}</span>
       </span>

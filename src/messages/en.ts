@@ -158,6 +158,11 @@ export const en = {
     homeTitle: "Graphic design",
     homeDesc: "Reels covers, posters, branding and print, YouTube thumbnails and motion — a separate gallery.",
     sections: {
+      featured: {
+        title: "Selected work",
+        client: "Various clients",
+        desc: "Start here: eight pieces for different clients in different styles. Everything else is below, grouped by type.",
+      },
       reels: {
         title: "Reels covers",
         client: "Modme",
