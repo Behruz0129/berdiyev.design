@@ -7,9 +7,12 @@ import { ArrowLeft, ArrowRight, DownloadSimple, Sparkle, X } from "@phosphor-ico
 import { Container } from "@/components/Container";
 import { PageHeader } from "@/components/PageHeader";
 import { Reveal } from "@/components/Reveal";
-import { graphicPdf, graphicSections, type GraphicItem } from "@/data/graphic";
+import { featuredSection, graphicPdf, graphicSections, type GraphicItem } from "@/data/graphic";
 import { useLocale } from "@/contexts/LocaleContext";
 import { cn } from "@/lib/cn";
+
+/** Tepada tanlanganlar, keyin turlari bo'yicha to'liq ro'yxat. */
+const pageSections = [featuredSection, ...graphicSections];
 
 /**
  * Grafik dizayn galereyasi.
@@ -56,7 +59,7 @@ export function GraphicContent() {
 
         {/* Bo'limlarga tez o'tish */}
         <nav aria-label={t("graphic.pageTitle")} className="mt-8 flex flex-wrap gap-2">
-          {graphicSections.map((s) => (
+          {pageSections.map((s) => (
             <a
               key={s.id}
               href={`#${s.id}`}
@@ -70,7 +73,7 @@ export function GraphicContent() {
 
       <Container className="pb-20">
         <div className="grid gap-16">
-          {graphicSections.map((section, si) => (
+          {pageSections.map((section, si) => (
             <Reveal as="section" key={section.id} className="scroll-mt-24">
               <div id={section.id} className="scroll-mt-24" />
               <div className="flex flex-col gap-3 border-t border-line pt-6 md:flex-row md:items-start md:justify-between md:gap-10">

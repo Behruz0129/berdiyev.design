@@ -24,7 +24,7 @@ export type GraphicVideo = {
 };
 
 export type GraphicSection = {
-  id: "reels" | "carousel" | "posters" | "print" | "series" | "thumbnails" | "motion";
+  id: "featured" | "reels" | "carousel" | "posters" | "print" | "series" | "thumbnails" | "motion";
   /** Ustunlar soni katta ekranda. */
   columns: 2 | 3 | 4 | 6;
   ai?: boolean;
@@ -69,14 +69,14 @@ export const graphicSections: GraphicSection[] = [
     id: "posters",
     columns: 3,
     items: [
+      g("good-uzbek", 450, 800, "Good Uzbek · Poster"),
+      g("yoki", 565, 800, "YOKI · Apparel"),
       g("ad-crm-lms", 900, 1600, "Modme · CRM & LMS"),
       g("porla-light", 599, 800, "PORLA · Marathon"),
       g("pdp", 800, 800, "PDP University"),
       g("ad-sms", 1024, 1280, "Modme · SMS & IP"),
       g("porla-dark", 599, 800, "PORLA · Marathon"),
-      g("yoki", 565, 800, "YOKI · Apparel"),
       g("carousel-gamification", 1080, 1350, "Modme · Gamification"),
-      g("good-uzbek", 450, 800, "Good Uzbek · Poster"),
       g("ig-carousel", 764, 800, "Instagram · Carousel"),
     ],
   },
@@ -124,6 +124,36 @@ export const graphicSections: GraphicSection[] = [
     ],
   },
 ];
+
+/**
+ * Sahifa tepasidagi «Tanlangan ishlar». Yangi rasm qo'shmaydi — pastdagi
+ * bo'limlardan eng kuchlilarini oldinga chiqaradi, shuning uchun umumiy
+ * hisobga kirmaydi. Tartib ataylab aralash: turli mijoz va uslub yonma-yon
+ * tursin, birinchi ekran faqat Modme bo'lib ko'rinmasin.
+ *
+ * AI illyustratsiyali ishlar (reels, series) bu yerga kiritilmagan: ularning
+ * izohi butun bo'limga tegishli va o'z bo'limida turadi.
+ */
+const featuredFiles = [
+  "good-uzbek",
+  "porla-dark",
+  "yoki",
+  "ad-sms",
+  "badges",
+  "pdp",
+  "thumb-mobilografiya",
+  "carousel-1",
+];
+
+export const featuredSection: GraphicSection = {
+  id: "featured",
+  columns: 4,
+  items: featuredFiles.flatMap((file) =>
+    graphicSections
+      .flatMap((s) => s.items ?? [])
+      .filter((item) => item.src === `/graphic/${file}.jpg`),
+  ),
+};
 
 /** PDF portfolio — sahifadagi «Yuklab olish» tugmasi shu faylga olib boradi. */
 export const graphicPdf = "/graphic/Behruz-Berdiyev-Graphic-Design-Portfolio.pdf";
